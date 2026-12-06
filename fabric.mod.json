@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "smart_storage_bot",
+  "version": "${version}",
+  "name": "Smart Storage Bot",
+  "description": "Scans nearby containers and sorts items by category.",
+  "authors": ["You"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["ru.smartstoragebot.SmartStorageBot"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
